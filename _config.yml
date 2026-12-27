@@ -1,4 +1,5 @@
 base_url: https://www.denverpsychologyandwellness.com
+url: https://www.denverpsychologyandwellness.com
 title: Denver Psychology and Wellness
 email: drjohnbodycombe@gmail.com
 phone_number: (303) 731-6149
@@ -23,3 +24,7 @@ plugins:
 exclude:
   - .gitignore
   - README.md
+  - API_KEY_VERIFICATION.md
+  - CHANGES_SUMMARY.md
+  - TESTING_GUIDE_V2.md
+  - blog
