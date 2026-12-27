@@ -7,6 +7,7 @@
 
     <title>{% if page.meta_title %}{{ page.meta_title }}{% else %}{{ site.title }} | {{ page.title }}{% endif %}</title>
     <meta name="description" content="{% if page.meta_description %}{{ page.meta_description }}{% else %}{{ site.description }}{% endif %}" >
+    <link rel="canonical" href="{{ site.url }}{{ page.url | replace: 'index.html', '' }}" />
     <meta name="google-site-verification" content="{{ site.google_site_verification }}" />
     
     <!-- Open Graph / Facebook -->
@@ -52,11 +53,10 @@
           "Monday",
           "Tuesday",
           "Wednesday",
-          "Thursday",
-          "Friday"
+          "Thursday"
         ],
         "opens": "09:00",
-        "closes": "17:00"
+        "closes": "19:00"
       },
       "sameAs": "{{ site.base_url }}",
       "priceRange": "$$"
